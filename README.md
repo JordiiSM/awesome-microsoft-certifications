@@ -169,6 +169,7 @@ Microsoft Certified: AI Agent Builder Associate. The [English study guide effect
 - [Study guide (skills measured)](https://learn.microsoft.com/credentials/certifications/resources/study-guides/ab-620) - Official.
 - [AB-620 practice test](https://www.certifydeck.com/en/certifications/ab-620) - (CertifyDeck) Original questions on Copilot Studio, knowledge sources, tools, MCP and ALM.
 - [AB-620 vs PL-400](https://www.certifydeck.com/en/articles/ab-620-vs-pl-400) - (CertifyDeck) Who each one is for and the recommended order.
+- [AB-620 planning exercise](https://nextgencertprep.com/ab-620/learn/) - (NextGenCertPrep) Decide where to specify when a Copilot Studio agent should hand off to a person. Includes explanations for each choice, free without an account.
 
 ### AI-103 Azure AI Apps and Agents Developer
 

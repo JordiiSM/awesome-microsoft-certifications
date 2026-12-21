@@ -163,12 +163,13 @@ Microsoft Certified: Identity and Access Administrator Associate. 100 minutes, r
 
 ### AB-620 AI Agent Builder
 
-Microsoft Certified: AI Agent Builder Associate. Copilot Studio agents: planning and configuration 30-35%, integration and extension 40-45%, testing and management 20-25%.
+Microsoft Certified: AI Agent Builder Associate. The [English study guide effective December 18, 2026](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620) lists planning and configuration at 50-55%, integration and extension at 20-25%, and testing and management at 25-30%.
 
 - [Certification page](https://learn.microsoft.com/credentials/certifications/ai-agent-builder-associate/) - Official.
 - [Study guide (skills measured)](https://learn.microsoft.com/credentials/certifications/resources/study-guides/ab-620) - Official.
 - [AB-620 practice test](https://www.certifydeck.com/en/certifications/ab-620) - (CertifyDeck) Original questions on Copilot Studio, knowledge sources, tools, MCP and ALM.
 - [AB-620 vs PL-400](https://www.certifydeck.com/en/articles/ab-620-vs-pl-400) - (CertifyDeck) Who each one is for and the recommended order.
+- [AB-620 planning exercise](https://nextgencertprep.com/ab-620/learn/) - (NextGenCertPrep) Decide where to specify when a Copilot Studio agent should hand off to a person. Includes explanations for each choice, free without an account.
 
 ### AI-103 Azure AI Apps and Agents Developer
 
